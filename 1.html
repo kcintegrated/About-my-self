@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Card</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial;
+}
+
+.card {
+  width: 250px;          /* from Figma */
+  height: 200px;         /* from Figma */
+  background: white;     /* from Figma */
+  border-radius: 12px;   /* from Figma */
+  padding: 20px;
+
+  /* shadow from Figma */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+
+  /* animation */
+  transition: transform 0.10s, box-shadow 0.10s;
+}
+
+.card:hover {
+  transform: translatey(-10px);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.25);
+}
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h3>Web Design</h3>
+  <p>I build websites</p>
+</div>
+
+</body>
+</html>
